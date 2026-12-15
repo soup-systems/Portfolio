@@ -1,6 +1,6 @@
 # HomeLab | Development infrastructure
 
-My working home infrastructure for developing and testing software. The diagram shows the live setup at a logical level. The Packet Tracer model of this setup is planned, separate from the [Networking coursework](networking.md).
+My working home infrastructure for developing and testing software. The diagrams show my HomeLab, separate from the simulated [Networking coursework](networking.md).
 
 ## Agent Hub
 
@@ -20,6 +20,12 @@ flowchart LR
 ```
 
 This is a logical view, not the real endpoint or peer list. Peer approval is manual; access policy and onboarding can be refined later.
+
+### Packet Tracer topology
+
+![Packet Tracer diagram showing the home LAN, ISP CGNAT, internet, WireGuard VPS, and remote clients](assets/homelab-topology.png)
+
+This layout shows the underlying network paths. WireGuard runs over those paths, with the VPS as its hub. The bare-metal VM host is marked as planned.
 
 ## Three-month objectives
 
