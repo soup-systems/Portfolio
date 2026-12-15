@@ -1,23 +1,6 @@
-# HomeLab | Infrastructure and networking
+# HomeLab | Development infrastructure
 
-Two related projects: a simulated small-business network to practice segmentation and a working home lab for my development workflow. The Packet Tracer topology is a simulation, not a diagram of my home network.
-
-## Secure Multi-VLAN Small Business Network
-
-### Secure Multi-VLAN Small Business Network
-
-A segmented multi-VLAN small office network design using a Cisco 2911 router and 3560 multilayer switch.
-
-Includes:
-- Inter-VLAN routing using SVIs
-- DHCP relay from a centralized server
-- NAT overload at the router edge
-- ACL-based segmentation (Admin, Office, Server, IoT, Guest, Management)
-- Cisco device hardening for secure management
-
-**[Download Full PDF](../Secure%20Multi%20VLAN%20Small%20Business%20Network%20-%20Jacob%20Lau.pdf)**
-
-<img width="770" height="481" alt="スクリーンショット 2025-11-20 030904" src="https://github.com/user-attachments/assets/73554d2b-6e61-48a7-81c2-e3ac7db13d94" />
+My working home infrastructure for developing and testing software. The diagram shows the live setup at a logical level. The Packet Tracer model of this setup is planned, separate from the [Networking coursework](networking.md).
 
 ## Agent Hub
 
