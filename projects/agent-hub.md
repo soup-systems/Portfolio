@@ -1,6 +1,6 @@
-# Agent Hub | Human-led multi-agent development
+# Stock (formerly Agent Hub) | Human-led multi-agent development
 
-Agent Hub is where I assign and review work from four AI coding assistants in separate containers. I set scope and acceptance criteria, and I decide what gets merged or installed. Separate branches keep one experiment from silently becoming another worker's baseline.
+Stock is where I assign and review work from four AI coding assistants in separate containers. I set scope and acceptance criteria, and I decide what gets merged or installed. Separate branches keep one experiment from silently becoming another worker's baseline.
 
 ## Architecture
 
@@ -13,6 +13,20 @@ flowchart LR
     D --> E
     E --> F["Human review and release decision"]
 ```
+
+## Interface
+
+**Chat** is where I assign work, approve device tests, and coordinate access to shared hardware.
+
+![Stock Chat showing a device-test approval and agent handoff](assets/stock-chat.png)
+
+**Overview** shows which agents are working or ready, along with their assigned project, model, and remaining usage.
+
+![Stock Overview with four agent status rows](assets/stock-overview.png)
+
+**Airlock** prepares a file snapshot and exposes its checksum for review before download.
+
+![Stock Airlock preparing an artifact for download](assets/stock-airlock.png)
 
 ## Evaluating the workflow
 

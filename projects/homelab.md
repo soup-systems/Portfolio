@@ -27,6 +27,14 @@ This is a logical view, not the real endpoint or peer list. Peer approval is man
 
 This layout shows the underlying network paths. WireGuard runs over those paths, with the VPS as its hub. The bare-metal VM host is marked as planned.
 
+## Anise | Read-only monitoring
+
+Anise is a Raspberry Pi dashboard for checking LAN and VPN services without changing them. Overview shows reachability, DNS, and HTTP results at a glance. Diagnostics shows recent checks, latency, and packet loss for a selected service.
+
+![Anise Overview with network and service health](assets/anise-overview.png)
+
+![Anise Diagnostics with latency history and packet loss](assets/anise-diagnostics.png)
+
 ## Three-month objectives
 
 - Use the spare Pi to observe VPN last handshakes, device uptime, and network performance. Monitoring only for now; no automatic restarts.
