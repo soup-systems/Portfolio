@@ -1,6 +1,6 @@
-# SoupX | Custom Linux desktop
+# SoupLand | Custom Linux desktop
 
-*SoupX is a working name.* I am building an Arch Linux desktop around Hyprland and Quickshell. The goal is to bring over the Windows workflows I actually use, not reproduce every feature.
+I am building an Arch Linux desktop around Hyprland and Quickshell. The goal is to bring over the Windows workflows I actually use, not reproduce every feature.
 
 ```mermaid
 flowchart LR
