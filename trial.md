@@ -1,6 +1,11 @@
 # Three-month trial | What would make it worthwhile?
 
-**Two priorities:** desktop SoupLM and Agent Hub improvements. SoupOS is in maintenance. SoupLand and HomeLab are parallel projects, not conditions for calling the trial a success.
+## Priority scorecard
+
+- [x] **Smoother Stock (formerly Agent Hub):** [Shipped the redesign and fixed mobile typing and agent-mention lag](projects/agent-hub.md#three-month-objectives). CLI recovery remains a separate Stock objective.
+- [ ] **Desktop SoupLM:** Build a local autocorrect layer across supported Windows apps and demo it alongside the Android version.
+
+SoupOS remains in maintenance. SoupLand and HomeLab are parallel projects, not conditions for calling the trial a success.
 
 ## Demos
 
