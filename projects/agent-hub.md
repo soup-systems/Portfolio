@@ -34,6 +34,6 @@ Track time from assignment to reviewed result, time lost to usage limits, and wh
 
 ## Three-month objectives
 
-- **Mobile first:** Test the agent-mention flow on a phone. Selecting an agent currently drops the keyboard; reopening it can lag or push the composer too high. Use that reproducible flow to guide the mobile redesign and gateway work.
-- **Recover predictable stoppages:** Inventory which CLI prompts interrupt work. Automate known, safe recovery steps. Leave approval, authentication, and unfamiliar prompts to a person rather than clearing them blindly or launching duplicate work.
+- [x] **Redesign Stock and fix mobile lag.** Shipped the new interface and fixed the lag in the mobile typing and agent-mention flow.
+- [ ] **Recover predictable stoppages:** Inventory which CLI prompts interrupt work. Automate known, safe recovery steps. Leave approval, authentication, and unfamiliar prompts to a person rather than clearing them blindly or launching duplicate work.
 
