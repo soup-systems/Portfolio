@@ -1,12 +1,12 @@
 # Three-month trial | What would make it worthwhile?
 
-**Two priorities:** desktop SoupLM and Agent Hub improvements. SoupOS is in maintenance. SoupX and HomeLab are parallel projects, not conditions for calling the trial a success.
+**Two priorities:** desktop SoupLM and Agent Hub improvements. SoupOS is in maintenance. SoupLand and HomeLab are parallel projects, not conditions for calling the trial a success.
 
 ## Demos
 
 | Now | At the end |
 | --- | --- |
-| SoupOS running on my phone | SoupLM on Android and Windows, Linux if ready, plus the current SoupX desktop |
+| SoupOS running on my phone | SoupLM on Android and Windows, Linux if ready, plus the current SoupLand desktop |
 
 ## Investigation: How close is SoupLM to flagship autocorrect?
 
