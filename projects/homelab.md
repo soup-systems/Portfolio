@@ -37,6 +37,6 @@ Anise is a Raspberry Pi dashboard for checking LAN and VPN services without chan
 
 ## Three-month objectives
 
-- Use the spare Pi to observe VPN last handshakes, device uptime, and network performance. Monitoring only for now; no automatic restarts.
-- Bring up the new physical host with three separate VMs for Agent Hub, NAS, and local inference. Verify existing agent and phone-testing workflows before retiring the current setup. Keep these services private.
-- Plan a separate public edge on the VPS for a Minecraft server and possibly a portfolio site. Route only the intentionally public service traffic there; do not expose administration or the private VMs.
+- [x] **Deploy Anise on the spare Pi.** The read-only dashboard is live, with service health, VPN peer visibility, and network diagnostics. No automatic restarts.
+- [ ] Bring up the new physical host with three separate VMs for Agent Hub, NAS, and local inference. Verify existing agent and phone-testing workflows before retiring the current setup. Keep these services private.
+- [ ] Plan a separate public edge on the VPS for a Minecraft server and possibly a portfolio site. Route only the intentionally public service traffic there; do not expose administration or the private VMs.
