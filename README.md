@@ -8,7 +8,7 @@ I build Android software and the infrastructure I use to develop it. Here is wha
 
 - [SoupOS](projects/soupos.md): My daily-use Android launcher.
 - [Soupboard and SoupLM](projects/soupboard.md): An Android keyboard and an experiment in local language models.
-- [SoupX](projects/soupx.md): A custom Linux desktop prototype (working name).
+- [SoupLand](projects/soupx.md): A custom Linux desktop prototype.
 - [HomeLab](projects/homelab.md): The live infrastructure behind Agent Hub and my development workflow.
 
 ## Networking
