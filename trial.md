@@ -2,8 +2,9 @@
 
 ## Priority scorecard
 
-- [x] **Smoother Stock (formerly Agent Hub):** [Shipped the redesign and fixed mobile typing and agent-mention lag](projects/agent-hub.md#three-month-objectives). CLI recovery remains a separate Stock objective.
+- [x] **Smoother Stock (formerly Agent Hub):** [Shipped the redesign and fixed mobile typing and agent-mention lag](projects/agent-hub.md#three-month-objectives).
 - [ ] **Desktop SoupLM:** Build a local autocorrect layer across supported Windows apps and demo it alongside the Android version.
+- [ ] **Stock CLI recovery:** Recover from one known, safe CLI stoppage without opening the VM console. Demonstrate that the same job resumes once, and that unfamiliar prompts or prompts requiring approval or sign-in still go to me.
 
 SoupOS remains in maintenance. SoupLand and HomeLab are parallel projects, not conditions for calling the trial a success.
 
@@ -11,7 +12,7 @@ SoupOS remains in maintenance. SoupLand and HomeLab are parallel projects, not c
 
 | Now | At the end |
 | --- | --- |
-| SoupOS running on my phone | SoupLM on Android and Windows, Linux if ready, plus the current SoupLand desktop |
+| SoupOS running on my phone | SoupLM on Android and Windows, Linux if ready, plus the current SoupLand desktop and a Stock CLI recovery demo |
 
 ## Investigation: How close is SoupLM to flagship autocorrect?
 
@@ -28,3 +29,4 @@ One reported Astra Persistent run took **five sessions over roughly 24 hours** f
 - Time blocked specifically by usage limits.
 - Elapsed time from assignment to reviewed result.
 - My own review and device-testing time.
+- For the recovery demo: time to resume, whether the same job resumed once, and whether I had to intervene.
