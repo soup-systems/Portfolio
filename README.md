@@ -2,7 +2,7 @@
 
 I build Android software and the infrastructure I use to develop it. Here is what I built, how I tested it, and what I chose not to ship.
 
-**Three-month trial:** A local desktop autocorrect layer and a smoother Agent Hub are the two priorities. [Goals, demos, and trial scorecard](trial.md)
+**Three-month trial:** Stock’s redesign and mobile lag fixes are delivered. A local desktop autocorrect layer is the remaining priority. [Goals, demos, and trial scorecard](trial.md)
 
 ## Projects
 
